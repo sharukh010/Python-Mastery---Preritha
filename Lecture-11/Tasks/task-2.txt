@@ -1,0 +1,14 @@
+write a program in which you are going have 4 lists 
+ex: 
+names = ["burger","fries","pizza","nachos"]
+prices = [10,12,13,14]
+ratings = [4.2,4.1,3.8,4.9]
+drinks = ["coke","shake","leamonade","sprite"]
+
+sample output: 
+================
+Name: burger 
+Drink: coke 
+Price: 10 USD 
+Rating: 4.2 Stars
+================= 

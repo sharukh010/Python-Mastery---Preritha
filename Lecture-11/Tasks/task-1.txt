@@ -1,0 +1,14 @@
+Write a program which stores food items in a list 
+ex: 
+items = ["burger","coke","fries","shake","pizza","tea"]
+use the enumerate a sort out the food items and drinks 
+sample output: 
+Food: 
+burger
+fries
+pizza 
+
+Drinks: 
+coke 
+shake 
+tea 

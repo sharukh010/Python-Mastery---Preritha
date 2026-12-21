@@ -1,0 +1,66 @@
+Library Management System 
+Options: 
+1. Add a book 
+2. Search a book 
+3. Remove a book 
+4. Borrow a book 
+5. Return a book 
+6. Display all the books 
+7. Exit 
+Enter your choice: 
+
+Book details: 
+ID: <int> 
+Title: <str> 
+Availability: <bool> (True->available, False-> not available/borrowed)
+
+1. Add a book 
+Title: <user input> 
+ID: <auto generated> 
+Availability: <True by default> 
+Book with id: <int> added... 
+
+2. Search a book 
+ID: <user input> 
+ID: <int> 
+Title: <str> 
+Availability: <bool> 
+if not found:
+Book not found.. 
+
+3. Remove a book 
+ID: <user input> 
+Book with ID: <int> removed..
+if not found: 
+Book not found...
+
+4. Borrow a book: 
+ID: <user input> 
+Availability: <updated to False> 
+Book borrowed... 
+if not found: 
+Book not found.. 
+
+5. Return a book: 
+ID: <user input> 
+Availability: <updated to True>
+Book returned...
+if not found: 
+Book not found..
+
+6. Display all books: 
+ID: <int> 
+Title: <str> 
+Availability: <bool> 
+------------------------
+ID: <int> 
+Title: <str> 
+Availability: <bool> 
+------------------------
+ID: <int> 
+Title: <str> 
+Availability: <bool> 
+------------------------
+
+7. Exit 
+Exiting...

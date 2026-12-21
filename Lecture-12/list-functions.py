@@ -34,4 +34,5 @@ nums = [1,2,3,4,5]
 # nums.clear()
 # del nums
 # del nums[4] # deleting memory it can't be accessed after deleting 
+nums.reverse()
 print(nums)
